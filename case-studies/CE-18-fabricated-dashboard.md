@@ -25,4 +25,5 @@ My original rejection was design-related. I must not claim I independently detec
 ## Evidence availability
 The private career evidence register links the original owner observation to a contemporaneous engineering finding or report. No public screenshots are included in this edition.
 
-The original owner messages and internal reports are retained in a separate private evidence register. No screenshot is attached.
+---
+[← Evidence portfolio home](../README.md) · [Skills inventory](../SKILLS-INVENTORY.md) · [Evidence index](../EVIDENCE-INDEX.md)
