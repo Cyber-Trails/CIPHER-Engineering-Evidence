@@ -17,8 +17,9 @@ This portfolio documents what I personally **observed, questioned, hypothesized,
 | Test validity | [Contaminated desktop automation test (CE-30)](case-studies/CE-30-test-environment.md) |
 | Privacy-by-design | [Unauthorized listening treated as security defect (CE-22)](case-studies/CE-22-private-audio.md) |
 | Supply-chain continuity | [Dependency abandonment and fallback planning (CE-29)](case-studies/CE-29-dependency-continuity.md) |
+| SDLC and release discipline | [Engineering practices I defined](ENGINEERING-PRACTICES.md) |
 
-Read the [skills inventory](SKILLS-INVENTORY.md), [evidence index](EVIDENCE-INDEX.md).
+Read the [skills inventory](SKILLS-INVENTORY.md), the [evidence index](EVIDENCE-INDEX.md) and the [engineering practices](ENGINEERING-PRACTICES.md) I set for the project.
 
 ## Source and verification policy
 
@@ -26,4 +27,4 @@ Case study identifiers point to a separately maintained **private** evidence reg
 
 **Publication status:** Approved first public edition. No screenshots have been attached or independently rechecked against the current Mac runtime. Outcomes are based on the supplied October 21–22, 2026 career evidence exports, which preserved reported findings from engineering records. Current CIPHER_P1 status may differ. Historical versions are used only for learning history, not as current architectural authority.
 
-For the product itself, see [CIPHER Showcase](https://github.com/Cyber-Trails/CIPHER-Showcase).
+For the product itself, see [CIPHER Showcase](https://github.com/Cyber-Trails/CIPHER-Showcase): [security controls and their status](https://github.com/Cyber-Trails/CIPHER-Showcase/blob/main/docs/security-first.md) and [milestones with recorded results](https://github.com/Cyber-Trails/CIPHER-Showcase/blob/main/docs/milestones.md).
