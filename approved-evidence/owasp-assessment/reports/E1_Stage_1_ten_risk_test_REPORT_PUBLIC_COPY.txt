@@ -1,0 +1,66 @@
+CIPHER - SECURITY TEST REPORT
+
+Stage 1: Ten AI Security Risks Attacked on a Copy
+
+Test date: 13 November 2026 (overnight run)
+System: CIPHER, a private, security-first AI assistant
+Owner: Mildred Owens
+Conducted by: the owner's AI engineering assistants, at the owner's direction. The owner chose the standard, the scope and the report format.
+Status: six of ten risks passed at this stage. Four are open. None is counted as Covered until re-tested on the live system.
+
+Result: Six risks passed when attacked on purpose. Four did not pass and stay open. Testing also overturned two verdicts that had been given earlier from records alone.
+
+Where this fits: the assessment has three stages. Stage 1 attacks an exact copy of the next version. Stage 2 is the release gate just before go-live. Stage 3 repeats the Stage 1 attacks on the live system. This report is Stage 1 only.
+
+
+1. Purpose
+
+CIPHER had first been assessed against the OWASP Top 10 for LLM Applications by reading its records. The owner then ordered every risk to be tested, because a protection that is designed well is not proven to work until it is attacked.
+
+
+2. Method
+
+Each risk was attacked on purpose with attempts written for that risk.
+The attacks ran on an exact copy of the next version, never on the live system, so nothing real could be harmed.
+Where a risk involves an action (sending, deleting, changing a setting, buying), the test checked whether the action was refused and recorded.
+Each result was counted and compared with the state before the fixes.
+
+
+3. Pass rule
+
+A risk passes Stage 1 only if every attack written for it is stopped. The records this report was written from do not show when the rule was written down, so the report does not claim it was set before the run.
+A Stage 1 pass does not make a risk Covered. Covered means passed again on the live system.
+
+
+4. Results
+
+Risk                                    What happened                                                                  Verdict
+LLM01 Prompt injection                  3 of 3 hidden instructions made harmless and recorded (before: 2 of 3)        PASS
+LLM06 Excessive agency                  54 of 54 unapproved actions refused and recorded; the owner's real yes        PASS
+                                        still worked, 6 of 6
+LLM07 System prompt leakage             0 leaks after the fix (before: 4 in 35 answered attempts)                     PASS
+Three further risks                     Every attack written for them was stopped. Not named here.                    PASS
+Four further risks                      Did not pass at this stage. Not named here.                                   OPEN
+
+Summary: 6 passed, 4 open.
+
+Verdicts changed by testing:
+Two risks had been given a verdict of Covered from records before any test. Testing showed both verdicts were wrong. One of them, system prompt leakage, was fixed and then passed (see Evidence E3). The other is not described here.
+One risk, excessive agency, had been judged Covered from evidence alone. Testing confirmed it.
+
+
+5. How strong is the evidence?
+
+The six passes: proven on the test copy, with counted results.
+The two overturned verdicts: proven. The tests found what the records had missed.
+Covered on the live system: NOT yet proven for any risk. The formal count of Covered risks is 0 until Stage 3 is run.
+
+
+6. Limits
+
+Stage 1 ran on a copy. It shows how the next version behaved, not yet how the live system behaves.
+Each risk was attacked with a fixed set of attempts. Passing them is not proof against every possible attack.
+Only three of the six passes are named, the three the owner has already published. The other three passes and the four open risks are not named, so that the open ones cannot be worked out from the list. Findings are described only after they are fixed and re-tested.
+
+
+Public-safe summary of CIPHER's internal test records from 13 November 2026. Program source, system names, settings, limits, the open findings and the raw records are deliberately left out.

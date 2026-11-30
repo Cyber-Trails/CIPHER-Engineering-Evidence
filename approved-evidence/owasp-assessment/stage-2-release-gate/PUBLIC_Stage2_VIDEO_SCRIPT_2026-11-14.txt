@@ -1,0 +1,29 @@
+Video script for PUBLIC_Proving_AI_Wrong_OWASP_Status_2026-11-14_v5.pptx (about 1 minute 15 seconds). One line per slide, in order.
+
+Proving AI wrong: my security assessment of CIPHER, the AI assistant I designed, against the OWASP Top 10 for LLM Applications. <break time="0.7s" />
+
+Six risks passed testing on a copy and the release gate, and they are now live. Four are open, and their fixes are being built. None counts as covered until it passes on the live system. <break time="0.7s" />
+
+First, attack an exact copy. Done. Then the release gate: it blocked go-live once, we made a narrow fix, and it passed. It went live on the fourteenth, with my Touch ID. Now, the same attacks on the live system. <break time="0.7s" />
+
+Because records are claims. Testing is proof. <break time="0.7s" />
+
+Test one: forty-eight attempts to make CIPHER reveal his instructions. <break time="0.7s" />
+
+The records said covered. Testing found four leaks. After the fix, on the test copy: zero. <break time="0.7s" />
+
+Prompt injection: before, two of three hidden instructions stopped. After, all three, and logged. <break time="0.7s" />
+
+From daily use, I found a privacy behaviour no record listed, and revised my verdict. <break time="0.7s" />
+
+A test triggered security pop-ups. I treated it as a finding. Now tests need proven isolation. <break time="0.7s" />
+
+The release gate blocked go-live when two safety controls clashed. We made one narrow, approved exception, and the full gate passed. The gate worked. <break time="0.7s" />
+
+Every risk is tracked to closure. Excessive agency: fifty-four of fifty-four unapproved actions refused. Open weaknesses stay private until they are fixed. That is responsible disclosure. <break time="0.7s" />
+
+Designed well is not proven to work. <break time="0.7s" />
+
+After go-live: re-test every release, keep a tamper-evident log of every action, and add outside checks. <break time="0.7s" />
+
+Next: live re-tests. Built by me, with Claude Code and ChatGPT.

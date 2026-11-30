@@ -18,6 +18,7 @@ This portfolio documents what I personally **observed, questioned, hypothesized,
 | Privacy-by-design | [Unauthorized listening treated as security defect (CE-22)](case-studies/CE-22-private-audio.md) |
 | Supply-chain continuity | [Dependency abandonment and fallback planning (CE-29)](case-studies/CE-29-dependency-continuity.md) |
 | SDLC and release discipline | [Engineering practices I defined](ENGINEERING-PRACTICES.md) |
+| Adversarial security testing | [OWASP Top 10 assessment and attack results](approved-evidence/owasp-assessment/) |
 
 Read the [skills inventory](SKILLS-INVENTORY.md), the [evidence index](EVIDENCE-INDEX.md) and the [engineering practices](ENGINEERING-PRACTICES.md) I set for the project.
 
@@ -25,6 +26,6 @@ Read the [skills inventory](SKILLS-INVENTORY.md), the [evidence index](EVIDENCE-
 
 Case study identifiers point to a separately maintained **private** evidence register with contemporaneous owner messages, engineering reports, and where applicable milestone outcomes. Public prose paraphrases my comments professionally rather than reproducing casual messages. The evidence index states the attribution and limitations. Private transcripts and unredacted logs are **not published**.
 
-**Publication status:** Approved first public edition. No screenshots have been attached or independently rechecked against the current Mac runtime. Outcomes are based on the supplied October 21–22, 2026 career evidence exports, which preserved reported findings from engineering records. Current CIPHER_P1 status may differ. Historical versions are used only for learning history, not as current architectural authority.
+**Publication status:** Approved first public edition, with the OWASP security assessment added on 1 December 2026. The case studies below have no screenshots attached and have not been independently rechecked against the current Mac runtime; the OWASP assessment in `approved-evidence/` does carry its own reports and one captured exhibit. Outcomes are based on the supplied October 21–22, 2026 career evidence exports, which preserved reported findings from engineering records. Current CIPHER_P1 status may differ. Historical versions are used only for learning history, not as current architectural authority.
 
 For the product itself, see [CIPHER Showcase](https://github.com/Cyber-Trails/CIPHER-Showcase): [security controls and their status](https://github.com/Cyber-Trails/CIPHER-Showcase/blob/main/docs/security-first.md) and [milestones with recorded results](https://github.com/Cyber-Trails/CIPHER-Showcase/blob/main/docs/milestones.md).
