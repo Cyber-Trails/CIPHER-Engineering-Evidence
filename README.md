@@ -1,6 +1,6 @@
 # CIPHER Engineering Evidence | Skills Developed Through Building an AI Assistant
 
-**Personal learning and professional evidence portfolio | Initial public edition (October 2026)**
+**Personal learning and professional evidence portfolio | Updated 14 December 2026**
 
 This portfolio documents what I personally **observed, questioned, hypothesized, tested, specified, challenged, and decided** while directing the evolution of CIPHER, a security-first AI assistant. It is not a representation that I independently programmed CIPHER.
 
@@ -19,6 +19,11 @@ This portfolio documents what I personally **observed, questioned, hypothesized,
 | Supply-chain continuity | [Dependency abandonment and fallback planning (CE-29)](case-studies/CE-29-dependency-continuity.md) |
 | SDLC and release discipline | [Engineering practices I defined](ENGINEERING-PRACTICES.md) |
 | Adversarial security testing | [OWASP Top 10 assessment and attack results](approved-evidence/owasp-assessment/) |
+| Stopping a release that passed its tests | [The rebuild I kept on hold (DE-01)](case-studies/DE-01-rebuild-kept-on-hold.md) |
+| Incident handling | [A privacy fault treated as an incident (DE-02)](case-studies/DE-02-privacy-incident.md) |
+| Independent review | [A false claim in a passing report (DE-03)](case-studies/DE-03-false-claim-in-a-passing-report.md) |
+| Testing my own controls | [The tests that failed, and the gaps still open (DE-04)](case-studies/DE-04-control-tests-that-failed.md) |
+| Release evidence | [Release test record, December 2026](RELEASE-RECORD.md) |
 
 Read the [skills inventory](SKILLS-INVENTORY.md), the [evidence index](EVIDENCE-INDEX.md) and the [engineering practices](ENGINEERING-PRACTICES.md) I set for the project.
 
@@ -26,6 +31,8 @@ Read the [skills inventory](SKILLS-INVENTORY.md), the [evidence index](EVIDENCE-
 
 Case study identifiers point to a separately maintained **private** evidence register with contemporaneous owner messages, engineering reports, and where applicable milestone outcomes. Public prose paraphrases my comments professionally rather than reproducing casual messages. The evidence index states the attribution and limitations. Private transcripts and unredacted logs are **not published**.
 
-**Publication status:** Approved first public edition, with the OWASP security assessment added on 1 December 2026. The case studies below have no screenshots attached and have not been independently rechecked against the current Mac runtime; the OWASP assessment in `approved-evidence/` does carry its own reports and one captured exhibit. Outcomes are based on the supplied October 21–22, 2026 career evidence exports, which preserved reported findings from engineering records. Current CIPHER_P1 status may differ. Historical versions are used only for learning history, not as current architectural authority.
+**What the dates mean:** The CE case studies describe September and October 2026 and are based on career evidence exports from October 21–22, 2026. The DE case studies and the release record describe December 2026. The OWASP reports describe tests from November and December 2026. Each page describes what was recorded on its date; it is not a statement about how CIPHER behaves today. The case studies have no screenshots attached.
+
+**Open work is shown as open.** CIPHER is in development. Some gaps on these pages are not closed yet, and each one says so. I publish the failures with the passes. I do not publish code, keys, private data, or the steps to use a gap.
 
 For the product itself, see [CIPHER Showcase](https://github.com/Cyber-Trails/CIPHER-Showcase): [security controls and their status](https://github.com/Cyber-Trails/CIPHER-Showcase/blob/main/docs/security-first.md) and [milestones with recorded results](https://github.com/Cyber-Trails/CIPHER-Showcase/blob/main/docs/milestones.md).

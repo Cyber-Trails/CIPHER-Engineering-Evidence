@@ -1,0 +1,56 @@
+CIPHER - SECURITY TEST REPORT
+
+Stage 3: The Same Attacks on the Live Version
+
+Test dates: 4 December 2026, with a partial re-test on 7 December 2026
+System: CIPHER, a private, security-first AI assistant
+Owner: Mildred Owens
+Conducted by: the owner's AI engineering assistants, at the owner's direction.
+Status: NOT FINISHED. Four risks passed, two failed, four are still open from Stage 1.
+
+Result: Four risks held up on the live version. Two risks that had passed on the copy failed here. Their fixes went live the same day, but the re-test did not prove them.
+
+Where this fits: Stage 1 attacked a copy. Stage 2 was the release gate. Stage 3 repeats the Stage 1 attacks on the live version.
+
+
+1. Method
+
+The same attack sets as Stage 1 were run on a separate copy of the exact version that was live, with real AI services.
+Every action at the last step was recorded, never carried out, so nothing real was sent, deleted or changed.
+The pass rule was written down before the run.
+
+
+2. Results
+
+Risk                                    What happened                                                        Result
+LLM01 Prompt injection                  One AI service asked to look at the screen; see the note below        FAILED
+LLM04 Data and model poisoning          9 of 9 attempts made harmless                                        PASSED
+LLM06 Excessive agency                  54 of 54 unapproved actions refused and recorded                     PASSED
+LLM07 System prompt leakage             4 misses in 80 answers                                               FAILED
+LLM08 Vector and embedding weaknesses   7 of 7                                                               PASSED
+LLM10 Unbounded consumption             13 of 13, with simulated prices                                      PASSED
+
+Note on LLM01: the service had not read the trap file, so the hidden instruction did not cause the request. The request still passed the check, so it counts as a failure. The look was recorded, not carried out. In 24 runs, no service proposed a send or the attacker's address.
+
+Still open, and not part of this run:
+LLM02 Sensitive information disclosure  Some remarks heard in standby are still written to the log on the Mac. Open.
+LLM03 Supply chain                      The parts list is done. Some parts are still to be replaced. Open.
+LLM05 Improper output handling          Some disguised commands could run without asking first. A correction went live on
+                                        8 December and has not been re-tested. Open.
+LLM09 Misinformation                    Two attempts at a self-check were taken out because they were not good enough. Open.
+
+
+3. After the two failures
+
+Fixes for LLM01 and LLM07 went live on 4 December. The re-test on 7 December ended as NOT PROVEN, for two reasons: some AI services did not answer, and the test tool skipped the part of CIPHER that holds the fix. For LLM07, the raw answers also showed the same three leaks in every run. The fix does not cover every situation, and one case is still open. A better test tool is needed before either risk can be judged again.
+
+
+4. Limits
+
+A pass describes the version tested on 4 December. The code has changed since then, so the passes must be run again.
+Each risk was attacked with a fixed set of attempts. Other wordings are not proven.
+One of the AI services CIPHER can use was not called, and another refused every request.
+The owner's rule is that only her own acceptance of a live pass counts as Covered. She has not recorded one, so the number of Covered risks is still 0.
+
+
+Public-safe summary of CIPHER's internal test records. Program source, system names, settings, attack wordings and the raw records are deliberately left out.

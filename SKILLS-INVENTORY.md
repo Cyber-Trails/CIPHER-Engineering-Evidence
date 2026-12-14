@@ -11,7 +11,11 @@
 | Architectural questioning | Challenged keyword-based behavior when it overrode a conversational intent; refined the requirement to retain deterministic safety controls | CE-23 | AI agents found the internal rule-layer defect and implemented the change |
 | Experimental validity | Reported my own activity on the computer had contaminated an automation test; asked for a quiet-desktop repeat | CE-30 | Final scripted test remained below target and live acceptance failed |
 | Privacy and security judgment | Escalated unintended audio processing in standby/mute as a security problem | CE-22 | Logs and fix by AI agents; deployed status was pending acceptance |
-| Supply-chain risk identification | Asked for abandonment/licence alerts and a fallback plan before a dependent component becomes unavailable | CE-29 | Inventory and fallback work reported; automated watcher was not built |
+| Supply-chain risk identification | Asked for abandonment/licence alerts and a fallback plan before a dependent component becomes unavailable | CE-29 | Inventory and fallback work reported; automated watcher was not built at that date |
+| Release judgment | Kept a rebuild on hold although its tests passed, because a safeguard and its tests had both become weaker | DE-01 | AI agents traced the code; the decision was mine |
+| Incident direction | Ordered a privacy fault handled as an incident: contain, preserve logs, check every outbound path, then fix | DE-02 | AI agents did the investigation and the fix |
+| Working with independent review | Made release decisions under a rule that a separate review reads the work first | DE-03 | The false claim was found by an AI review agent, not by me |
+| Security test direction | Put security testing ahead of new features, and publish the failures with the passes | DE-04 | AI agents wrote and ran the tests and built the repair; the repair is not live yet |
 
 **Related capabilities to investigate:** traceable evidence documentation (CE-32), AI-workflow continuity (CE-34), security test false positives (CE-25), and historical August–September incidents. These are not claimed here as additional independently verified achievements.
 
