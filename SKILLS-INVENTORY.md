@@ -4,6 +4,10 @@
 
 | Skill demonstrated | What I personally did | Evidence | Boundary |
 |---|---|---|---|
+| Recovery design | Directed how to recover missing files: use the working system as the map, copy real files instead of links, and test with the originals blocked | DE-05 | AI agents found the skipped links, wrote the code and ran the checks |
+| Supervising AI agents | Questioned AI engineering work, and gave the direction for five faults the AI engineer admitted | DE-08 | AI agents traced the code and made the repairs |
+| Security governance | Diagnosed that the 14 controls were sound and the implementation was at fault; asked whether protection had been weakened, and held the release when the trace showed it had; directed the repair | DE-07 | AI agents counted the rules, traced the code and wrote the repairs; the work continues |
+| Breaking a failing process | Recognized that repeated patches were causing new problems, and returned the work to the approved design | DE-06 | AI agents traced the limits and wrote the code |
 | Symptom-based troubleshooting | Identified likely microphone pickup causing CIPHER to interrupt itself | CE-08 | AI coding agents performed log analysis; keyboard pickup was not separately confirmed |
 | Challenging test assumptions | Questioned biometric enrollment similarity results under controlled quiet-room conditions and requested control checks | CE-10 | AI agents confirmed residue-scoring cause and changed code; voice lock remained in shadow mode |
 | Least privilege | Declined an overly broad Accessibility permission, deferring the feature | CE-01 | Does not establish formal enterprise IAM implementation |

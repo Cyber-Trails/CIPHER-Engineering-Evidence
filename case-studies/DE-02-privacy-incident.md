@@ -10,6 +10,10 @@ While a routing change was being prepared, the engineering work found that text 
 ## What I observed, reasoned, or decided
 I ordered it handled as an incident rather than as a normal bug: contain the exposure first with controls that already existed, preserve the logs, check every path that sends anything out, and only then fix it, in one reviewed change. I also ruled that older saved items whose privacy status could not be verified must stay on the Mac.
 
+Before the fix, I stopped the release and asked for the cause first:
+
+> "Determine how personal and protected information enters the complete model request, including history, retrieved memory and derived responses. Report the root cause, existing mechanisms that can be reused, and the simplest effective correction." (December 12)
+
 ## What the engineering investigation established
 The AI engineering agents reproduced the fault with made-up data. The logs keep no message text. The order of events makes it likely that some private text was sent, but the logs cannot prove which words.
 
@@ -24,6 +28,8 @@ I did not find, reproduce or fix the fault; AI coding agents did. Anything alrea
 
 ## Evidence availability
 My written instructions, the incident record and the test results are kept privately. No private content appears in them or here.
+
+*Quotes on this page are from my recorded directions, shortened, with spelling and punctuation corrected.*
 
 ---
 [← Evidence portfolio home](../README.md) · [Skills inventory](../SKILLS-INVENTORY.md) · [Evidence index](../EVIDENCE-INDEX.md)

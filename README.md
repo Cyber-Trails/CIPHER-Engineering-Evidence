@@ -8,8 +8,15 @@ This portfolio documents what I personally **observed, questioned, hypothesized,
 
 ## Start here
 
+### [What I personally solved →](WHAT-I-SOLVED.md)
+
+The problems where my own insight led to the fix, and the releases I stopped.
+
 | What recruiters can assess | Evidence-backed examples |
 |---|---|
+| Finding the fix | [Recovering the missing faces (DE-05)](case-studies/DE-05-recovering-the-missing-faces.md); [Breaking a patching loop (DE-06)](case-studies/DE-06-breaking-the-patching-loop.md) |
+| Supervising AI agents | [Faults admitted, directions given (DE-08)](case-studies/DE-08-supervising-ai-engineering.md) |
+| Security governance | [Rescuing the security layer (DE-07)](case-studies/DE-07-rescuing-the-security-layer.md) |
 | Hypothesis-driven troubleshooting | [Microphone self-interruption (CE-08)](case-studies/CE-08-microphone-interruption.md); [Biometric validation failure (CE-10)](case-studies/CE-10-invalid-biometric-check.md) |
 | Least-privilege decisions | [Broad OS permission declined (CE-01)](case-studies/CE-01-least-privilege.md) |
 | User acceptance and data integrity | [Dashboard rejected despite passing tests (CE-18)](case-studies/CE-18-fabricated-dashboard.md) |
@@ -22,7 +29,7 @@ This portfolio documents what I personally **observed, questioned, hypothesized,
 | Stopping a release that passed its tests | [The rebuild I kept on hold (DE-01)](case-studies/DE-01-rebuild-kept-on-hold.md) |
 | Incident handling | [A privacy fault treated as an incident (DE-02)](case-studies/DE-02-privacy-incident.md) |
 | Independent review | [A false claim in a passing report (DE-03)](case-studies/DE-03-false-claim-in-a-passing-report.md) |
-| Testing my own controls | [The tests that failed, and the gaps still open (DE-04)](case-studies/DE-04-control-tests-that-failed.md) |
+| Testing my own controls | [29 control tests: what they found and the repair (DE-04)](case-studies/DE-04-control-tests-that-failed.md) |
 | Release evidence | [Release test record, December 2026](RELEASE-RECORD.md) |
 
 Read the [skills inventory](SKILLS-INVENTORY.md), the [evidence index](EVIDENCE-INDEX.md) and the [engineering practices](ENGINEERING-PRACTICES.md) I set for the project.
@@ -33,6 +40,6 @@ Case study identifiers point to a separately maintained **private** evidence reg
 
 **What the dates mean:** The CE case studies describe September and October 2026 and are based on career evidence exports from October 21–22, 2026. The DE case studies and the release record describe December 2026. The OWASP reports describe tests from November and December 2026. Each page describes what was recorded on its date; it is not a statement about how CIPHER behaves today. The case studies have no screenshots attached.
 
-**Open work is shown as open.** CIPHER is in development. Some gaps on these pages are not closed yet, and each one says so. I publish the failures with the passes. I do not publish code, keys, private data, or the steps to use a gap.
+**Open work is shown as open.** CIPHER is in active development. Where a repair is still under way, the page says so. Code, keys and private data are not published.
 
 For the product itself, see [CIPHER Showcase](https://github.com/Cyber-Trails/CIPHER-Showcase): [security controls and their status](https://github.com/Cyber-Trails/CIPHER-Showcase/blob/main/docs/security-first.md) and [milestones with recorded results](https://github.com/Cyber-Trails/CIPHER-Showcase/blob/main/docs/milestones.md).

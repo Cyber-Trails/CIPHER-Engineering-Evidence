@@ -1,13 +1,15 @@
-# DE-04 | Testing my own controls, and publishing the failures
+# DE-04 | Testing my own security controls: 29 tests, 7 findings, one repair
 
 **Date:** December 13, 2026 (PST)  
-**Status:** OPEN. A repair is built and tested; it is not live yet  
+**Status:** Repair built and tested; waiting for release approval (open until then)  
 **Case ID:** DE-04
 
 ## Situation
 CIPHER's security controls had been written down and partly tested. Several situations had never been tested at all, such as an emergency stop in the middle of a long job. A passing release did not cover them.
 
 ## What I observed, reasoned, or decided
+> "Keep all outstanding security verification requirements on the closure checklist. Do not mark partially verified controls as closed." (December 7)
+
 I put security testing ahead of new features. The untested control cases were tested before more was built on top of them.
 
 ## What the engineering investigation established
@@ -39,6 +41,8 @@ AI coding agents wrote and ran the tests and built the repair. The direction and
 
 ## Evidence availability
 The test report, the repair report and the review records are kept privately. No screenshots are included.
+
+*Quotes on this page are from my recorded directions, shortened, with spelling and punctuation corrected.*
 
 ---
 [← Evidence portfolio home](../README.md) · [Skills inventory](../SKILLS-INVENTORY.md) · [Evidence index](../EVIDENCE-INDEX.md)
