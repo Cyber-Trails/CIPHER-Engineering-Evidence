@@ -1,0 +1,3 @@
+EVIDENCE 2 - the same version, test copy made complete (15 Dec 2026, 03:0x)
+4877 passed, 145 skipped, 14 xfailed, 66 warnings in 992.77s (0:16:32)
+Failed: 0

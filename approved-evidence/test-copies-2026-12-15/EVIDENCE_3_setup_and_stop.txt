@@ -1,0 +1,12 @@
+EVIDENCE 3 - the setup step and the automatic stop (15 Dec 2026)
+
+Setup step output:
+assets copied
+presence programs built
+poses: 28 (main has 28)
+READY: <test copy> (full copies, no links; .test_env_ready written)
+
+A full test run attempted in a copy that was not set up:
+NOT SET UP (Loy 2026-12-15: no copy may be missing files): this work copy has not been made complete, so the full suite would fail on missing files. Run first:
+  zsh <scripts>/prepare_test_env.sh <test copy>
+(refused, exit code 2)

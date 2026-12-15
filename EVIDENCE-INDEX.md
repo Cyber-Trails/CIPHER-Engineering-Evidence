@@ -20,6 +20,7 @@ These are **case references**, not direct public copies of source material. Full
 | DE-06 | A, owner's own messages | Added restrictions traced to their authority; unsupported limits loosened; first corrections live on 8 December 2026 | Owner wrote the code; desktop help is reliable in every application |
 | DE-07 | A, owner's own dated decisions | Weakened rebuild stopped; first repair live on 11 December 2026; second built and tested, not live | That the security layer is finished; owner wrote or traced the code |
 | DE-08 | A, dated engineering messages and owner's numbered decisions | Five engineering faults admitted on record, each paired with an owner direction | That every repair is finished; that no fault can return |
+| DE-09 | A, owner's own messages on 15 December 2026 | Same code version: 23 failed and 3 errors in an incomplete copy, 0 failed and 4,877 passed in a complete one; full test runs in an unprepared copy are refused automatically | Solved for good (waits for the next full test runs); owner wrote the setup or the check |
 
 **Reproduction trail:** The private register `02_ENGINEERING_INCIDENT_EVIDENCE_REGISTER.md` holds precise T1/T2 or ENG2 references and engineering report paths. The private file `03_SCREENSHOT_AND_SOURCE_REFERENCE_GUIDE.md` specifies how to obtain evidence excerpts. Those files are not included here because they contain detailed internal paths and unedited owner material.
 

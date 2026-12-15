@@ -14,7 +14,7 @@ The problems where my own insight led to the fix, and the releases I stopped.
 
 | What recruiters can assess | Evidence-backed examples |
 |---|---|
-| Finding the fix | [Recovering the missing faces (DE-05)](case-studies/DE-05-recovering-the-missing-faces.md); [Breaking a patching loop (DE-06)](case-studies/DE-06-breaking-the-patching-loop.md) |
+| Finding the fix | [Recovering the missing faces (DE-05)](case-studies/DE-05-recovering-the-missing-faces.md); [Breaking a patching loop (DE-06)](case-studies/DE-06-breaking-the-patching-loop.md); [Ending false test failures (DE-09)](case-studies/DE-09-complete-test-copies.md) |
 | Supervising AI agents | [Faults admitted, directions given (DE-08)](case-studies/DE-08-supervising-ai-engineering.md) |
 | Security governance | [Rescuing the security layer (DE-07)](case-studies/DE-07-rescuing-the-security-layer.md) |
 | Hypothesis-driven troubleshooting | [Microphone self-interruption (CE-08)](case-studies/CE-08-microphone-interruption.md); [Biometric validation failure (CE-10)](case-studies/CE-10-invalid-biometric-check.md) |
